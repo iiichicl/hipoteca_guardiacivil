@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hipoteca Guardia Civil - Tu hipoteca en España, sin rodeos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="icon" type="png" href="iconoprincipal.png">
+</head>
+<body>
+    <header>
+        <div class="title">
+            <img class="icono" src="iconoprincipal.png" alt="icono" height="40px" width="40px">
+            <h1>HIPOTECA <strong>GUARDIA CIVIL</strong></h1>
+        </div>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href=""><strong>Contáctanos Gratis</strong></a></li>
+        </ul>
+    </header>
+    <article>
+        <section class="eslogan">
+            <img src="fondo4.jpg" alt="guardia civil armada">
+            <br>
+            <br>
+            <h2>Consulta <strong>gratuita</strong></h2>
+            <p class="subtitle">Escríbenos y te atenderemos hoy mismo.</p>
+            <br>
+            <br>
+            <br>
+            <br>
+        </section>
+        <br>
+        <section class="formulario">
+            <div class="contacts2">
+                <h3>Otras formas de contacto</h3>
+                <a href="https://api.whatsapp.com/send/?phone=34609452314&text&type=phone_number&app_absent=0">
+                    <div class="wsp">
+                        <img src="whatsapp.png" alt="" height="18px" width="18px">
+                        <p>Whatsapp - Respuesta inmediata</p>
+                    </div>
+                </a>
+                <a href="tel:+34910605055">
+                    <div class="options">
+                        <img src="pngegg.png" alt="" height="20px" width="20px">
+                        <p>+34 910 605 055</p>
+                    </div>
+                </a>
+                <a href="tel:+34609452314">
+                    <div class="options">
+                        <img src="telefono.png" alt="" height="13px" width="13px">
+                        <p>+34 609 452 314</p>
+                    </div>
+                </a>
+                <a href="mailto:info@i-credit.es">
+                    <div class="options">
+                        <img src="mail.png" alt="" height="16px" width="16px">
+                        <p>info@i-credit.es</p>
+                    </div>
+                </a>
+                <div class="schedule2">
+                    <h3>Horario de atención</h3>
+                    <ul>
+                        <li>Lunes a Jueves: 9:00 - 18:00</li>
+                        <li>Viernes: 9:00 - 15:00</li>
+                        <li>Sábado y Domingo: cerrado</li>
+                        <li class="warning">(hora de Madrid - CET/CEST)</li>
+                    </ul>
+                </div>
+                <div class="schedule2">
+                    <h3>Visitanos</h3>
+                    <p>Paseo de la Infanta Isabel, 27</p>
+                    <p>1ª planta exterior izquierda</p>
+                    <p>28014 - Madrid, España</p>
+                </div>
+            </div>
+            <form id="miFormulario" action="https://formspree.io/f/xwvdwjdk" method="POST">
+                <label for="name">
+                    Nombre Completo
+                </label>
+                <br>
+                <input type="text" id="name" name="name" placeholder="Tu nombre">
+                <br>
+                <label for="email">
+                    Email
+                </label>
+                <br>
+                <input type="email" id="email" name="email" placeholder="tu@email.com">
+                <br>
+                <label for="number">
+                    Teléfono/WhatsApp
+                </label>
+                <br>
+                <input type="tel" id="number" name="number" placeholder="+34 600 000 000">
+                <br>
+                <label for="options">
+                    ¿En qué podemos ayudarte?
+                </label>
+                <select id="options" name="options">
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="prestamo">Préstamo hipotecario</option>
+                    <option value="hipoteca">Cambio de hipoteca/Subrogación</option>
+                    <option value="deudas">Reunificación de deudas</option>
+                    <option value="personal">Préstamo personal</option>
+                </select>
+                <br>
+                <label for="situation">
+                    Cuéntanos tu situación
+                </label>
+                <textarea id="situation" name="situation"></textarea>
+                <br>
+                <div class="politica">
+                    <input class="checkbox" type="checkbox" id="politica" name="politica">
+                    <label for="politica">He leído y acepto la <a href="politicadeprivacidad.html">Política de privacidad</a></label>
+                </div>
+                <br>
+                <button type="submit">Enviar consulta gratuita</button>
+            </form>
+        </section>
+    </article>    
+    <footer>
+        <p class="info">Consulta gratuita - Sin compromiso - Respondemos hoy</p>
+        <div class="cc">© 2026 Hipoteca Guardia Civil - Todos los derechos reservados</div>
+    </footer>
+</body>
+</html>

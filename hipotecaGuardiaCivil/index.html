@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hipoteca Guardia Civil - Tu hipoteca en España, sin rodeos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="png" href="iconoprincipal.png">
+    <script src="script2.js" defer></script>
+    <script src="calculo.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="title">
+            <img class="icono" src="iconoprincipal.png" alt="icono" height="40px" width="40px">
+            <h1>HIPOTECA <strong>GUARDIA CIVIL</strong></h1>
+        </div>
+        <ul>
+            <li><a href=""><strong>Inicio</strong></a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contáctanos Gratis</a></li>
+        </ul>
+    </header>
+    <article>
+        <section class="eslogan">
+            <img src="foto_fondo1.png" alt="guardia civil">
+            <div class="popup">
+                <h2>Porque cada héroe, <strong>merece su hogar</strong></h2>
+                <p class="subtitle">Sabemos lo que significa servir. Por eso entendemos tus necesidades más que nadie</p>
+                <p class="info">Consulta gratuita - Sin compromiso - Respondemos hoy</p>
+                <button type="button" class="solicitar"><a href="contacto.html">Solicitar consulta ahora</a></button>
+                <button id="scrollSol" type="button" class="function">¿Cómo funciona?</button>
+            </div>
+            <ul>
+                <li>💸 <b>Sin coste inicial</b></li>
+                <li>⏱️ <b>Respuesta en 24h</b></li>
+                <li>🗯️ <b>Atención vía WhatsApp</b></li>
+                <li>📄 <b>Gestionamos tus documentos</b></li>
+            </ul>
+        </section>
+        <section class="page">
+            <div class="stonks">
+                <ul>
+                    <li><strong>45+</strong>Bancos colaboradores en España</li>
+                    <li><strong>20+</strong>Años de experiencia</li>
+                    <li><strong>98%</strong>Tasa de aprobación hipotecaria</li>
+                </ul>
+            </div>
+            <h3>Entendemos tus necesidades y las dificultades que afrontas</h3>
+            <h4>Por eso estamos aquí para asesorarte. Te lo simplificamos paso a paso:</h4>
+            <div class="obs">
+                <div class="square">
+                    <h4>Movilidad por destino</h4>
+                    <p>Sabemos que tu profesión no te permite en muchas ocasiones una estabilidad. 
+                        Nosotros nos encargamos de buscarte el lugar que mejor cumpla tus condiciones laborales.
+                    </p>
+                </div>
+                <div class="square">
+                    <h4>Falta de tiempo</h4>
+                    <p>Tenemos en cuenta que no tienes tiempo que perder entre guardias, turnos complicados y
+                        tu disponibilidad para servir a tu país. Compararemos esas ofertas hipotecarias nosotros
+                        por ti.
+                    </p>
+                </div>
+                <div class="square">
+                    <h4>Ahorrar en costes</h4>
+                    <p>Conseguir un buen tipo de interés y reducir los gastos asociados puede suponer un ahorro 
+                        importante a largo plazo. Podemos ofrecerte hipotecas de 80%, 90% y hasta 100% más gastos.</p>
+                </div>
+                <div class="square">
+                    <h4>Planificar la compra de tu vivienda</h4>
+                    <p>Tomar una decisión tan importante requiere información clara, asesoramiento y una 
+                        financiación adaptada a tus objetivos. Tendremos en cuenta cada necesidad que tengas.</p>
+                </div>
+            </div>
+            <div id="sol">
+                <h3>¿Cómo conseguimos tu hipoteca?</h3>
+                <h4>De manera rápida, sencilla y transparente.</h4>
+                <div class="steps">
+                    <div class="row">
+                        <p>1</p>
+                        <p>2</p>
+                        <p>3</p>
+                        <p>4</p>
+                    </div>
+                    <div class="sections">
+                        <div>
+                        <h3>Consulta gratuita</h3>
+                        <p>Por WhatsApp, teléfono o email.
+                            En 15 minutos te daremos un diagnóstico.</p>
+                    </div>
+                    <div>
+                        <h3>Encontraremos la mejor oferta</h3>
+                        <p>Tendremos en cuenta tu salario y tu situación personal. Contamos con más de 45 bancos españoles
+                            que encajaran perfectamente contigo.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Gestionamos el papeleo</h3>
+                        <p>NIE/DNI, documentación, formularios bancarios... Déjanoslo a nosotros. Tú solo revisas y apruebas
+                            cada etapa.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Firma y recoge tus llaves</h3>
+                        <p>Te acompañaremos a la firma final. Tu hogar estará esperándote.</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="calculo">
+            <div>
+                <h3>Calcula tu cuota mensual</h3>
+                <h4>Una estimación rápida y sencilla para que te sirva visualmente</h4>
+                <div class="card">
+                    <div class="control">
+                        <div class="header">
+                            <span>Precio del piso</span>
+                            <strong id="precioTexto">80.000 €</strong>
+                        </div>
+                        <input type="range" id="precio" min="50000" max="500000" step="5000" value="80000">
+                    </div>
+                    <div class="control">
+                        <div class="header">
+                        <span>Plazo de la hipoteca</span>
+                        <strong id="plazoTexto">10 años</strong>
+                    </div>
+                    <input type="range" id="plazo" min="5" max="30" step="1" value="10">
+                    </div>
+                    <hr>
+                    <p>Entrada estimada (20%):<strong id="entrada">16.000 €</strong>·Tipo fijo estimado: 3,19%</p>
+                    <div class="resultado">
+                        <span>Cuota mensual estimada</span>
+                        <strong id="cuota">624 €/mes</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="valoraciones">
+            <h3>Lo que opinan nuestros clientes</h3>
+            <h4>Valoramos la opinión de los que han pasado por nuestras manos</h4>
+            <div class="opiniones">
+                <div class="google-review">
+            <div class="review-top">
+                <div class="stars">
+                    ★★★★★
+                    <span>5,0</span>
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google">                
+            </div>
+                <p class="review-text">
+                    "Sin ellos no hubiera sido posible alcanzar la hipoteca que me han concedido. 
+                    Los recomiendo para encontrar hipoteca en las mejores condiciones."
+                </p>
+                <div class="review-user">
+                    <div class="avatar">
+                        RM
+                    </div>
+                    <div>
+                        <strong>Rafael M.</strong>
+                        <span>Hace 2 semanas</span>
+                    </div>
+                </div>
+            </div>
+        <div class="google-review">
+            <div class="review-top">
+                <div class="stars">
+                    ★★★★★
+                    <span>5,0</span>
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google">                
+            </div>
+                <p class="review-text">
+                    "Han llevado mi caso, un tanto especial, con mucha profesionalidad. 
+                    Me están ayudando a llevarlo lo mejor posible y buscando todas las facilidades."
+                </p>
+                <div class="review-user">
+                    <div class="avatar">
+                        RD
+                    </div>
+                    <div>
+                        <strong>Roberto D.</strong>
+                        <span>Hace 3 semanas</span>
+                    </div>
+                </div>
+            </div>
+                    <div class="google-review">
+            <div class="review-top">
+                <div class="stars">
+                    ★★★★★
+                    <span>5,0</span>
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google">                
+            </div>
+                <p class="review-text">
+                    "Excelentes profesionales, te acompañan en todo el proceso hasta el final. 
+                    Siempre buscando las mejores condiciones del mercado. Salió perfectamente la operación."
+                </p>
+                <div class="review-user">
+                    <div class="avatar">
+                        BR
+                    </div>
+                    <div>
+                        <strong>Boris R.</strong>
+                        <span>Hace 4 semanas</span>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <button type="button"><a href="https://i-credit.es/">Ver reseñas desde Google</a></button>
+        </section>
+        <section class="number">
+            <h2>Te esperamos</h2>
+            <div class="contact">
+                <h3>Contáctanos</h3>
+                <div>
+                    <a href="tel:+34910605055">
+                        <img src="telefono.png" alt="telefono">
+                    </a>
+                    <a href="tel:+34609452314">
+                        <p>+34 609 45 23 14</p>
+                    </a>
+                    <a href="tel:+34910605055">
+                        <p>| +34 910 60 50 55</p>
+                    </a>
+                    <a href="tel:+34609452314">
+                        <img src="whatsapp.png" alt="whatsapp">
+                        <p>+34 609 45 23 14</p>
+                    </a>
+                </div>
+            </div>
+            <div class="schedule">
+                <h3>Horarios</h3>
+                <p><b>Lunes - Jueves</b></p>
+                <p>09:00h - 18:00h</p>
+                <p><b>Viernes</b></p>
+                <p>09:00h - 15:00h</p>
+                <p><b>Sábado y Domingo</b></p>
+                <p>Cerrados</p>
+            </div>
+        </section>
+    </article>
+    <footer>
+        <p class="info">Consulta gratuita - Sin compromiso - Respondemos hoy</p>
+        <div class="cc">© 2026 Hipoteca Guardia Civil - Todos los derechos reservados</div>
+    </footer>
+</body>
+</html>
